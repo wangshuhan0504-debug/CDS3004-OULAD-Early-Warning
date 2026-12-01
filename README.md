@@ -1,7 +1,7 @@
 # CDS3004 Data Mining Group Project
 
 **Working title:** Who falls behind? Early warning from learning-platform behaviour  
-**中文标题:** 谁会在课程中掉队？基于学习平台行为数据的早期预警
+
 
 This repository contains the reproducible analysis for a two-person CDS3004 data-mining project using the Open University Learning Analytics Dataset (OULAD).
 
