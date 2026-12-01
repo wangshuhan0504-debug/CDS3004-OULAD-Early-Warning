@@ -1,4 +1,14 @@
 # Stage 1-3 Code Guide
+## Environment setup
+
+Use Python 3.12 and run these commands from the repository root on macOS or Linux:
+
+```bash
+python3.12 -m venv .venv
+.venv/bin/python -m pip install -r requirements.txt
+```
+
+Download OULAD and extract the seven CSV files into `data/raw/oulad/` as described in `README.md`.
 
 Run these scripts in order from the project root with the local virtual environment:
 
