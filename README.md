@@ -17,6 +17,8 @@ The Random Forest alert threshold was set on the validation split to target a 15
 | F1 | 0.4207 |
 | PR-AUC | 0.8737 |
 
+![Random Forest confusion matrix on the held-out test set](confusion_matrix.png)
+
 The alert list was highly precise and covered about 27% of all at-risk test records. It can help staff prioritise a small set of cases for review. The study did not measure the effect of contacting students.
 
 ## Data source
