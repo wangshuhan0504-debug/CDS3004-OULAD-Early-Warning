@@ -6,6 +6,18 @@ This project uses the Open University Learning Analytics Dataset (OULAD) to iden
 
 Each record represents one student in one module presentation. The at-risk label combines `Fail` and `Withdrawn`. The analysis covers data quality, feature engineering, similarity, classification, clustering, and association rule mining.
 
+## Analysis workflow
+
+```mermaid
+flowchart LR
+    A["OULAD data"] --> B["Build features from days 0–27"]
+    B --> C["Classification<br/>Rank records by risk"]
+    B --> D["Clustering<br/>Describe behaviour profiles"]
+    B --> E["Association rules<br/>Identify patterns linked to risk"]
+```
+
+See the [Project Code Guide](CODE_GUIDE.md) for the full workflow.
+
 ## Main result
 
 The Random Forest alert threshold was set on the validation split to target a 15% alert budget. On the test split, it flagged **703 of 4,904 records (14.34%)**. Of those flagged records, **690** had an at-risk outcome.
